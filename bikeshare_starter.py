@@ -18,9 +18,11 @@ def get_filters():
     print('Hello! Let\'s explore some US bikeshare data!')
     # get user input for city (chicago, new york city, washington). HINT: Use a while loop to handle invalid inputs
 
+    # Test neuer Dokumentation des Codes am 09.04.2026
 
     # get user input for month (all, january, february, ... , june)
 
+    # April, 09, 2026
 
     # get user input for day of week (all, monday, tuesday, ... sunday)
 
