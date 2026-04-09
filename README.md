@@ -8,10 +8,12 @@ Datum 08.04.2026
 ### Project Title
 Replace the Project Title
 Bikeshare-Projekts 
+Neuer Branch erstellt mit dem Titel Refactoring
 
 ### Description
 Describe what your project is about and what it does
 Das Ziel des Bikeshare-Projekts ist es, Python zu nutzen, um Daten im Zusammenhang mit Bikesharing-Systemen zu erforschen. Es enthält eine Python-Datei und eine oder mehrere Datendateien.
+Versuch Änderungen zu machen 
 
 ### Files used
 Include the files used
